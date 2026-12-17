@@ -1,8 +1,8 @@
 package com.osudpotro.posmaster.securityadmistration.role;
 
-import com.osudpotro.posmaster.action.Action;
-import com.osudpotro.posmaster.action.ActionNotFoundException;
-import com.osudpotro.posmaster.action.ActionRepository;
+import com.osudpotro.posmaster.securityadmistration.action.Action;
+import com.osudpotro.posmaster.securityadmistration.action.ActionNotFoundException;
+import com.osudpotro.posmaster.securityadmistration.action.ActionRepository;
 import com.osudpotro.posmaster.common.EntityNotFoundException;
 import com.osudpotro.posmaster.securityadmistration.module.ModuleInfo;
 import com.osudpotro.posmaster.securityadmistration.module.ModuleInfoRepository;
@@ -17,9 +17,7 @@ import org.springframework.data.domain.Pageable;
 import org.springframework.stereotype.Service;
 
 import java.util.ArrayList;
-import java.util.HashSet;
 import java.util.List;
-import java.util.Set;
 
 @AllArgsConstructor
 @Service

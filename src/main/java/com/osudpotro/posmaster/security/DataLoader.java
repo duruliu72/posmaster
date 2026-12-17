@@ -1,11 +1,8 @@
 package com.osudpotro.posmaster.security;
 
-import com.osudpotro.posmaster.action.Action;
-import com.osudpotro.posmaster.action.ActionNotFoundException;
-import com.osudpotro.posmaster.action.ActionRepository;
+import com.osudpotro.posmaster.securityadmistration.action.Action;
+import com.osudpotro.posmaster.securityadmistration.action.ActionRepository;
 import com.osudpotro.posmaster.securityadmistration.permission.*;
-import com.osudpotro.posmaster.securityadmistration.resource.Resource;
-import com.osudpotro.posmaster.securityadmistration.resource.ResourceAction;
 import com.osudpotro.posmaster.securityadmistration.resource.ResourceDetailsRepository;
 import com.osudpotro.posmaster.securityadmistration.resource.ResourceRepository;
 import com.osudpotro.posmaster.securityadmistration.role.Role;

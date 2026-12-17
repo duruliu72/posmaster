@@ -1,6 +1,6 @@
 package com.osudpotro.posmaster.user;
 
-import com.osudpotro.posmaster.action.ActionDto;
+import com.osudpotro.posmaster.securityadmistration.action.ActionDto;
 import com.osudpotro.posmaster.securityadmistration.permission.PermissionActionDto;
 import com.osudpotro.posmaster.securityadmistration.resource.ResourceDto;
 import com.osudpotro.posmaster.securityadmistration.role.RoleDto;

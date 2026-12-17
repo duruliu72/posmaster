@@ -1,6 +1,6 @@
 package com.osudpotro.posmaster.securityadmistration.resource;
 
-import com.osudpotro.posmaster.action.ActionService;
+import com.osudpotro.posmaster.securityadmistration.action.ActionService;
 import com.osudpotro.posmaster.common.DuplicateEntityException;
 import com.osudpotro.posmaster.common.EntityNotFoundException;
 import com.osudpotro.posmaster.common.EntitySelfParentException;

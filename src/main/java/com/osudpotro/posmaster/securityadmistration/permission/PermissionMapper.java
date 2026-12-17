@@ -1,6 +1,6 @@
 package com.osudpotro.posmaster.securityadmistration.permission;
 
-import com.osudpotro.posmaster.action.ActionDto;
+import com.osudpotro.posmaster.securityadmistration.action.ActionDto;
 import com.osudpotro.posmaster.securityadmistration.module.ModuleInfo;
 import com.osudpotro.posmaster.securityadmistration.resource.*;
 import org.springframework.stereotype.Component;

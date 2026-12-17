@@ -1,6 +1,6 @@
 package com.osudpotro.posmaster.securityadmistration.permission;
 
-import com.osudpotro.posmaster.action.ActionDto;
+import com.osudpotro.posmaster.securityadmistration.action.ActionDto;
 import lombok.Data;
 
 @Data

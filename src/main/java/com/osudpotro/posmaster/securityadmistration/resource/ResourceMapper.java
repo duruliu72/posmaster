@@ -1,5 +1,5 @@
 package com.osudpotro.posmaster.securityadmistration.resource;
-import com.osudpotro.posmaster.action.ActionDto;
+import com.osudpotro.posmaster.securityadmistration.action.ActionDto;
 import com.osudpotro.posmaster.securityadmistration.module.ModuleInfo;
 import org.springframework.stereotype.Component;
 

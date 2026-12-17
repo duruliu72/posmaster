@@ -1,5 +1,5 @@
 package com.osudpotro.posmaster.securityadmistration.resource;
-import com.osudpotro.posmaster.action.Action;
+import com.osudpotro.posmaster.securityadmistration.action.Action;
 import com.osudpotro.posmaster.common.BaseEntity;
 import jakarta.persistence.*;
 import lombok.AllArgsConstructor;

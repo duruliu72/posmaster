@@ -1,4 +1,4 @@
-package com.osudpotro.posmaster.action;
+package com.osudpotro.posmaster.securityadmistration.action;
 
 import com.osudpotro.posmaster.securityadmistration.resource.ResourceAction;
 import com.osudpotro.posmaster.user.auth.AuthService;

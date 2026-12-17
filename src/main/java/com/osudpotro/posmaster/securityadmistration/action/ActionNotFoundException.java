@@ -1,4 +1,4 @@
-package com.osudpotro.posmaster.action;
+package com.osudpotro.posmaster.securityadmistration.action;
 
 public class ActionNotFoundException extends RuntimeException {
     public ActionNotFoundException() {

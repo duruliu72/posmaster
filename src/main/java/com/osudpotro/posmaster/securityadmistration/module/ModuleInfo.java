@@ -27,5 +27,4 @@ public class ModuleInfo extends BaseEntity {
     private ModuleInfo parentModule;
     @OneToMany(mappedBy = "moduleInfo", cascade = CascadeType.ALL,orphanRemoval = true)
     private List<Resource> list=new ArrayList<>();
-
 }

@@ -1,9 +1,8 @@
-package com.osudpotro.posmaster.action;
+package com.osudpotro.posmaster.securityadmistration.action;
 
 import jakarta.validation.Valid;
 import lombok.AllArgsConstructor;
 import org.springframework.http.ResponseEntity;
-import org.springframework.security.access.prepost.PreAuthorize;
 import org.springframework.web.bind.annotation.*;
 import org.springframework.web.util.UriComponentsBuilder;
 

@@ -1,4 +1,4 @@
-package com.osudpotro.posmaster.action;
+package com.osudpotro.posmaster.securityadmistration.action;
 
 import org.mapstruct.Mapper;
 import org.mapstruct.MappingTarget;
